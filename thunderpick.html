@@ -1203,12 +1203,7 @@ main{padding:10px 10px 60px}
 .cookie-btn-accept:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,168,76,0.4)}
 .cookie-btn-reject{background:transparent;color:#8a8d9a;border:1px solid rgba(201,168,76,0.3)}
 .cookie-btn-reject:hover{background:rgba(255,255,255,0.05);color:#c9a84c;border-color:#c9a84c}
-@media (max-width:600px){
-  #goal-oracle-cookie-banner{padding:16px}
-  .cookie-content{flex-direction:column;gap:12px;text-align:center}
-  .cookie-actions{justify-content:center;width:100%}
-  .cookie-btn{flex:1;padding:12px}
-}
+.ck-short{display:none} @media (max-width:600px){ #goal-oracle-cookie-banner{padding:8px 10px;border-top-width:1px;box-shadow:0 -4px 14px rgba(0,0,0,0.5)} .cookie-content{flex-direction:row;flex-wrap:nowrap;align-items:center;gap:8px;text-align:start} .cookie-text{min-width:0} .cookie-title{display:none} .cookie-desc{font-size:12px;line-height:1.3} .ck-long{display:none} .ck-short{display:inline} .cookie-actions{flex:0 0 auto;flex-wrap:nowrap;gap:6px;width:auto} .cookie-btn{flex:0 0 auto;padding:8px 10px;font-size:11px;letter-spacing:0} }
 
 /* === Card header mobile fix v2 === */
 @media (max-width:600px){
@@ -1244,7 +1239,7 @@ main{padding:10px 10px 60px}
   <div class="cookie-content">
     <div class="cookie-text">
       <div class="cookie-title">🍪 We Use Cookies</div>
-      <div class="cookie-desc">We use cookies to enhance your experience, analyze traffic, and improve our AI predictions. By clicking "Accept", you agree to our use of cookies. See our <a href="/privacy" onclick="event.stopPropagation()">Privacy Policy</a> for more info.</div>
+      <div class="cookie-desc"><span class="ck-long">We use cookies to enhance your experience, analyze traffic, and improve our AI predictions. By clicking "Accept", you agree to our use of cookies. See our <a href="/privacy" onclick="event.stopPropagation()">Privacy Policy</a> for more info.</span><span class="ck-short">We use cookies for analytics. <a href="/privacy" onclick="event.stopPropagation()">Privacy Policy</a></span></div>
     </div>
     <div class="cookie-actions">
       <button class="cookie-btn cookie-btn-reject" onclick="rejectCookies()">Decline</button>
